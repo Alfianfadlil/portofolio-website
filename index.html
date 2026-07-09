@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio CV - Alfian Djauhari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#profile">Profil</a></li>
+        <li><a href="#education">Pendidikan</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#projects">Project</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <img src="profile.jpg" alt="Profile">
+
+        <h1>Alfian Djauhari</h1>
+        <p>Mahasiswa Teknik Informatika</p>
+        
+        <div class="contact">
+            <a href="https://wa.me/6281247657350" target="_blank" onclick="contactWA()">
+                WhatsApp
+            </a>
+
+            <a href="cv-alfian.pdf" download onclick="downloadCV()">
+                Download CV
+            </a>
+
+            <a href="mailto:alfian08042007@gmail.com">
+                Email
+            </a>
+        </div>
+    </aside>
+
+    <main class="content">
+
+        <section id="profile">
+            <h2>Profil</h2>
+            <p>
+                Saya mahasiswa Teknik Informatika yang memiliki minat
+                di bidang Web Development, UI/UX Design, dan Frontend Development.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Pendidikan</h2>
+            <ul>
+                <li>S1 Teknik Informatika (2025 - Sekarang)</li>
+                <li>SMA (2023 - 2025)</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Skill</h2>
+
+            <div class="skill">
+                <p>HTML</p>
+                <div class="bar"><div class="html"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>CSS</p>
+                <div class="bar"><div class="css"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>JavaScript</p>
+                <div class="bar"><div class="js"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>UI/UX Design</p>
+                <div class="bar"><div class="uiux"></div></div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Project</h2>
+
+            <div class="project-card">
+                <h3>Website Portfolio</h3>
+                <p>Membuat website portfolio pribadi menggunakan HTML, CSS, dan JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Landing Page E-Commerce</h3>
+                <p>Membuat tampilan landing page modern untuk toko online.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>UI Design Mobile App</h3>
+                <p>Merancang interface aplikasi mobile menggunakan Figma.</p>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
